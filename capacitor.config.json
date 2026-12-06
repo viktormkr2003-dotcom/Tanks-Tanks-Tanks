@@ -1,0 +1,6 @@
+{
+  "appId": "com.v1hans0n.tanks",
+  "appName": "Танки, Танки, Танки",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
